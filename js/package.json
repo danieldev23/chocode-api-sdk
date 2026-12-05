@@ -1,0 +1,32 @@
+{
+  "name": "chocode-api-sdk",
+  "version": "1.0.0",
+  "description": "Official Node.js / TypeScript SDK for ChoCode API Hub (Shopee, Shopee Affiliate, Lazada, Taobao, TikTok App)",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "chocode",
+    "shopee-api",
+    "shopee-affiliate",
+    "lazada-api",
+    "taobao-api",
+    "tiktok-api",
+    "ecommerce-api"
+  ],
+  "homepage": "https://chocode.com.vn/apis",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danieldev23/chocode-api-sdk.git"
+  },
+  "license": "MIT"
+}
