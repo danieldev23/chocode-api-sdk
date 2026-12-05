@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chocode"
+version = "1.0.0"
+description = "Official Python SDK & MCP Server for ChoCode API Hub (Shopee, Shopee Affiliate, Lazada, Taobao, TikTok App)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Danieldev", email = "huydevc23@gmail.com" }
+]
+keywords = [
+  "shopee-api",
+  "shopee-affiliate",
+  "lazada-api",
+  "taobao-api",
+  "tiktok-api",
+  "ecommerce-api",
+  "mcp-server",
+  "chocode"
+]
+urls = { Homepage = "https://chocode.com.vn/apis", Documentation = "https://chocode.com.vn/api-docs", Repository = "https://github.com/danieldev23/chocode-api-sdk" }
+
+[project.scripts]
+chocode-mcp = "chocode.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
